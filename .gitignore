@@ -1,0 +1,6 @@
+.claude/
+node_modules/
+dist/
+uploads/
+.env
+*.log
